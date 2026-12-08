@@ -22,8 +22,8 @@ const config: Config = {
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'MirrorParkStudios', // Usually your GitHub org/user name.
-  projectName: 'MPS-Documentation', // Usually your repo name.
+  organizationName: 'Mirror-Park-Studios', // Usually your GitHub org/user name.
+  projectName: 'documentation', // Usually your repo name.
 
   onBrokenLinks: 'throw',
 
